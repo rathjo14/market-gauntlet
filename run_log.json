@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "run_at": "2026-12-17T21:26:45.270Z",
+      "trigger": "schedule",
+      "evaluations": [],
+      "new_plays": [],
+      "slots_before": 0,
+      "slots_after": 0,
+      "errors": [
+        {
+          "phase": "generate",
+          "error": "invalid x-api-key"
+        }
+      ],
+      "status": "partial"
+    },
+    {
       "run_at": "2026-12-16T23:29:55.166Z",
       "trigger": "schedule",
       "evaluations": [],
@@ -434,22 +449,7 @@
         }
       ],
       "status": "partial"
-    },
-    {
-      "run_at": "2026-11-03T22:27:31.309Z",
-      "trigger": "schedule",
-      "evaluations": [],
-      "new_plays": [],
-      "slots_before": 0,
-      "slots_after": 0,
-      "errors": [
-        {
-          "phase": "generate",
-          "error": "Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
-        }
-      ],
-      "status": "partial"
     }
   ],
-  "last_run": "2026-12-16T23:29:55.166Z"
+  "last_run": "2026-12-17T21:26:45.270Z"
 }
